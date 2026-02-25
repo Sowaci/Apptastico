@@ -1,0 +1,444 @@
+/* =========================================
+   VARIABLES Y RESET
+   ========================================= */
+:root {
+    --bg-dark: #505c66; /* Color de fondo del Hero y Header */
+    --bg-light: #f5f5f5; /* Fondo sección logos */
+    --text-dark: #333333;
+    --text-gray: #777777;
+    --text-light: #ffffff;
+    --primary-blue: #4fa6dd; /* Botones azules */
+    --border-color: #e5e5e5;
+    --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-gray);
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-blue);
+}
+
+/* Contenedor principal para centrar contenido */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Elementos Placeholder para que veas dónde van tus imágenes */
+.placeholder-img {
+    background-color: #cccccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+    width: 100%;
+    height: 100%;
+}
+
+/* =========================================
+   CABECERA (Header)
+   ========================================= */
+.main-header {
+    background-color: var(--bg-dark);
+    padding: 20px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: var(--text-light);
+    font-family: 'Brush Script MT', cursive; /* Aproximación a la fuente cursiva */
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    padding: 5px 15px;
+    border-radius: 15px;
+    transition: background 0.3s;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+.hero {
+    background-color: var(--bg-dark);
+    padding: 40px 0 0 0; /* Padding inferior 0 para que el teléfono toque el borde */
+    color: var(--text-light);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-image {
+    flex: 1;
+    height: 400px; /* Altura de prueba para el placeholder */
+    position: relative;
+    top: 20px; /* Hace que el teléfono baje y parezca cortado */
+}
+
+.phone-placeholder {
+    border-radius: 30px 30px 0 0;
+    background-color: #222;
+}
+
+.hero-content {
+    flex: 1;
+    padding-bottom: 60px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-content .subtitle {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #d1d6da;
+}
+
+.hero-content .description {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    color: #a4b0b9;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    color: white;
+    border-bottom: 3px solid #3682b3; /* Efecto 3D */
+}
+
+.btn-secondary {
+    background-color: var(--primary-blue);
+    color: white;
+    padding: 8px 15px;
+    font-size: 0.85rem;
+    border-radius: 3px;
+}
+
+.or-text {
+    font-size: 0.9rem;
+    color: #a4b0b9;
+}
+
+.link-icon {
+    color: white;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* =========================================
+   MARCAS (Partners)
+   ========================================= */
+.partners {
+    background-color: var(--bg-light);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.partners-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que bajen si no caben */
+}
+
+.partner-logo {
+    color: #b3b3b3;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* =========================================
+   CARACTERÍSTICAS (Features)
+   ========================================= */
+.features {
+    padding: 60px 0;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.feature-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #cbd2d6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--text-gray);
+    margin-bottom: 20px;
+}
+
+.feature-box h3 {
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.feature-box p {
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   PROYECTOS SELECCIONADOS
+   ========================================= */
+.projects {
+    padding: 40px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.section-title {
+    color: var(--text-dark);
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.projects-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.project-item {
+    flex: 1 1 calc(25% - 15px); /* 4 columnas */
+    height: 150px; /* Altura placeholder */
+    border: 1px solid var(--border-color);
+    padding: 5px;
+    background: #fff;
+}
+
+/* =========================================
+   BOTTOM CONTENT (Blog & Twitter)
+   ========================================= */
+.bottom-content {
+    padding: 40px 0 60px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.bottom-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.blog-section, .twitter-section {
+    flex: 1;
+}
+
+/* Estilos de Blog */
+.blog-post {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.blog-img {
+    width: 80px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+.blog-info h4 {
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.blog-info p {
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-size: 0.7rem;
+    color: #aaa;
+}
+
+/* Estilos de Twitter */
+.tweet {
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+}
+
+.tweet p {
+    margin-bottom: 5px;
+}
+
+.older-entries {
+    font-size: 0.85rem;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.main-footer {
+    border-top: 1px solid var(--border-color);
+    padding: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-footer p {
+    font-size: 0.8rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    background-color: var(--primary-blue);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+/* =========================================
+   MEDIA QUERIES (Responsivo)
+   ========================================= */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .hero-image {
+        top: 0;
+        width: 80%;
+        height: 300px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .features-container {
+        flex-direction: column;
+    }
+
+    .project-item {
+        flex: 1 1 calc(50% - 15px); /* 2 columnas en tablet */
+    }
+
+    .bottom-container {
+        flex-direction: column;
+    }
+}
+
+/* Teléfonos móviles */
+@media (max-width: 480px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .partners-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .project-item {
+        flex: 1 1 100%; /* 1 columna en móvil */
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
